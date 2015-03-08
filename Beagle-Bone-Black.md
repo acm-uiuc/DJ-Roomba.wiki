@@ -2,6 +2,8 @@
 
 General instructions for connecting to and working with BBB
   - https://github.com/anujdeshpande/BBB-workshop
+  - user: ubuntu, password: temppwd
+  - `ssh ubuntu@192.168.7.2`
 
 # Connecting to PS3 controller
 First turn on bluetooth
